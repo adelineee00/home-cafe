@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home Cafe - Welcome</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Quicksand&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ====== Global Styles ====== */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f8f3ee;
+      color: #4b3b2a;
+      font-family: 'Quicksand', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+      margin: 0;
+    }
+
+    /* ====== Header ====== */
+    .main-header {
+      background-color: #7b4f38;
+      color: #fff8f0;
+      text-align: center;
+      padding: 60px 20px 50px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      animation: fadeInDown 1s ease forwards;
+    }
+
+    .main-header h1 {
+      font-size: 3rem;
+      letter-spacing: 1.5px;
+    }
+
+    .main-header p {
+      font-size: 1.2rem;
+      margin-top: 12px;
+      opacity: 0.9;
+      font-style: italic;
+    }
+
+    /* ====== Section Cards Container ====== */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      padding: 60px 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ====== Card Styles ====== */
+    .card {
+      position: relative;
+      width: 320px;
+      height: 420px;
+      border-radius: 20px;
+      overflow: hidden;
+      background-color: #fff;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      opacity: 0;
+      animation: fadeInUp 0.8s ease forwards;
+      animation-delay: var(--delay);
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: scale(1.05) rotate(1deg);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.3s ease;
+      border-radius: 20px;
+    }
+
+    .overlay {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 25px;
+      background: linear-gradient(to top, rgba(75, 59, 42, 0.9), rgba(75, 59, 42, 0.2));
+      color: #fff8f0;
+      box-sizing: border-box;
+    }
+
+    .overlay h2 {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    .overlay p {
+      font-size: 1rem;
+      margin: 0;
+      line-height: 1.3;
+      font-style: italic;
+      opacity: 0.9;
+    }
+
+    /* ====== Animations ====== */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInDown {
+      0% {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ====== Responsive ====== */
+    @media (max-width: 768px) {
+      .gallery {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 40px 20px;
+      }
+
+      .card {
+        width: 90%;
+        height: 380px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="main-header">
+    <h1>Welcome to Our Home Cafe</h1>
+    <p>Discover the cozy vibes and unique collections we offer</p>
+  </header>
+
+  <section class="gallery">
+    <!-- The Brewing Room -->
+    <a href="https://sites.google.com/view/cahayaaisyahazzahra/home#h.axwk6xrcdsu9" class="card" style="--delay: 0s;">
+      <img src="images/brewing.jpg" alt="The Brewing Room" />
+      <div class="overlay">
+        <h2>The Brewing Room</h2>
+        <p>Explore the art of brewing perfect coffee at home.</p>
+      </div>
+    </a>
+
+    <!-- The Cozy Corner -->
+    <a href="https://sites.google.com/view/cahayaaisyahazzahra/home#h.vptus8iizfwj" class="card" style="--delay: 0.2s;">
+      <img src="images/cozy.jpg" alt="The Cozy Corner" />
+      <div class="overlay">
+        <h2>The Cozy Corner</h2>
+        <p>Your personal nook to relax with a warm cup.</p>
+      </div>
+    </a>
+
+    <!-- The Mug Collection -->
+    <a href="https://sites.google.com/view/cahayaaisyahazzahra/home#h.xauq8l94rt" class="card" style="--delay: 0.4s;">
+      <img src="images/mugs.jpg" alt="The Mug Collection" />
+      <div class="overlay">
+        <h2>The Mug Collection</h2>
+        <p>Discover unique mugs that tell a story with every sip.</p>
+     </div>
+    </a>
+  </section>
+
+</body>
+</html>
